@@ -5,13 +5,17 @@ Science fiction empowers us to experiment imaginatively with possible outcomes o
 
 ## Zotero Library
 In my Zotero library, I am gathering sources which focus on:
+
 How fiction is used in AI alignment training and research
-Approaches using role-play
-Shaping and eliciting personas 
+- Approaches using role-play
+- Shaping and eliciting personas 
+
 AI Identity Boundaries 
-Different experimental methods used on LLMs and agentic AI to determine ‘where’ they are
-Philosophy (metaphysics, philosophy of physics) perspectives 
+- Different experimental methods used on LLMs and agentic AI to determine ‘where’ they are
+- Philosophy perspectives from metaphysics, philosophy of physics 
+  
 AI sentience or consciousness and model welfare
-Evaluation awareness, situational awareness
+- Evaluation awareness, situational awareness
+- Philosophy of the spectrum from intelligence to sentience and consciousness 
 
 In the future, I aim to (a) further deepen my conceptual understanding and practical experience in probing existing science fiction’s effects on alignment, and (b) experiment with co-creating new science fiction narratives to promote human-AI alignment. I hope to finish my master’s thesis with recommendations for narrative themes, identity boundaries, and word patterns and formal structures for effective AI alignment science fiction.
