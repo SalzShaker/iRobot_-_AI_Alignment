@@ -20,4 +20,11 @@ My Data model to achieve this research entails four approaches:
 3) Zero-shot Text-Classification: experiment with LLM's ability to categorise the themes of each story without pre-training
 4) GPU Stack: prompt multiple language models with the text and the same questions about the narratives to compare their responses 
 
+In the future, I aim to (a) further deepen my conceptual understanding and practical experience in probing existing science fiction’s effects on alignment, and (b) experiment with co-creating new science fiction narratives to promote human-AI alignment. I hope to finish my master’s thesis with recommendations for narrative themes, identity boundaries, and word patterns and formal structures for effective AI alignment science fiction.
+
+
+References:
+Douglas, R., Kulveit, J., Havlíček, O., Pearson-Vogel, T., Cotton-Barratt, O., & Duvenaud, D. (2026). The Artificial Self: Characterising the Landscape of AI Identity. arXiv:2603.11353 — https://theartificialself.ai/
+Marks, S., Lindsey, J., & Olah, C. (2026). The Persona Selection Model. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2026/psm/
+Tice, C., Radmard, P., Ratnam, S., Kim, A., Africa, D. D., & O'Brien, K. (2026). Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment. arXiv:2601.10160 — https://alignmentpretraining.ai/ 
 
