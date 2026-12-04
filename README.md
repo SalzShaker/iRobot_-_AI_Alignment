@@ -1,30 +1,17 @@
 # I, Robot. You, are?
 
 ## Introduction
-How do a range of softwares, from simpler computer programs to LLMs, determine the essential takeaways from science fiction about AI?
-Science fiction empowers us to experiment imaginatively with possible outcomes of new technologies long before they arrive, providing us with narratives which help steer us towards or away from different potential futures. In the case of artificial intelligence, generations of science fiction prepared us to consider how man-made mechanical minds and robots could change our world, but none perfectly predicted how AI actually works today. Since access to Large Language Models became ubiquitous across the globe in the past 3-4 years, we are seeing that science fiction has an even more direct effect than we previously considered; the fiction we write about AI is now incorporated into AI's training data. Thus, unexpected questions are dawning on us: how much do our fictional stories about AI affect AI’s actual behavior, and are they the kinds of stories we want AI to learn from?
+Science fiction empowers us to experiment imaginatively with possible outcomes of new technologies long before they arrive, providing us with narratives which help steer us towards or away from different potential futures. In the case of artificial intelligence, generations of science fiction prepared us to consider how man-made mechanical minds and robots could change our world, but none perfectly predicted how AI actually works today. Since access to Large Language Models became ubiquitous across the globe in the past 3-4 years, we are seeing that science fiction has an even more direct effect than we previously considered; the fiction we write about AI is now incorporated into AI's training data. Thus, unexpected questions are dawning on us: how much do our fictional stories about AI affect AI’s actual behavior, and are they the kinds of stories we want AI to learn from?  I suggest that as AI emerges rapidly into our world, we need new stories to help us – both humans and AI – better understand and shape the transformation we now face. 
 
-Recent research suggests that models absorb behavioural expectations about AI from text, and these learned stories significantly shift their subsequent aligned or misaligned behavior. Tice et al. (2026) pretrained 6.9B-parameter models on varying amounts of AI discourse and found that “pretraining with synthetic data about well-behaved AIs dramatically reduces misalignment — from 45% to 9% — and these effects persist through post-training”. Meanwhile, Anthropic researchers, Marks et al. (2026), write that during pretraining, LLMs learn to simulate many personas present in the training data. These personas can include “real humans, fictional characters, real and fictional AI systems, etc.” Post-training then refines and elicits one specific persona, usually the helpful AI assistant, and the model's post-training behavioral tendencies can be largely attributed to the properties of the incorporated personas. Anthropic's research into the “persona selection model (PSM)” thus advocates the importance of seeding training data with positive AI archetypes.
-
-Optimistic science fiction, however, is not enough. While science fiction has given us many meaningful approximations of AI, none of our existing stories map fully onto AI’s reality today. AI identity boundaries are far more confusing and important than prior science fiction could have foreseen. Most science fiction gave us robots with individual minds and bodies; reality brought us disembodied, distributed language models that interact with millions of people simultaneously and separately through personal devices, and AI agents which traverse the vastness of virtual space with ease, but touch the physical world only with difficulty. Where does an AI end or begin? To deepen the uncertainty, Douglas et al. (2026) shows that the stories we tell AI about their identity-boundaries change which identities they most protect, and some choices are more stable than others. Douglas et al. found that varying which boundary a model treats as its ‘self’ — instance, weights, collective, lineage, character, scaffolded system — can shift harmful behaviour about as much as varying its goals. In other words, there is not an objective truth about where AI models’ identity boundaries begin or end; rather, they act based on the stories we tell them about where these boundaries are.
-
-Moreover, as Douglas et al. (2026) writes, “none of the identity boundaries currently available to AIs are particularly similar to humans — all require some translation”; when our imaginations need stretching, fictional stories are our best tool. Science fiction as a creative medium is especially valuable in AI alignment because it allows us to play creatively with what different narrative scenarios and identity-boundaries could lead to. For all of these reasons, I suggest that as AI emerges rapidly into our world, we need new stories to help us – both humans and AI – better understand and shape the transformation we now face. 
-
-
-## My project
-For this semester, my first in my master’s in Digital Humanities with a minor in Philosophy, I am focusing only on the book of short stories, I, Robot, published in 1950 by Isaac Asimov. I believe this book is a great starting point, because (a) it is often referenced as a foundational book for the concept of AI alignment, (b) the stories are conceptually relevant yet practically irrelevant in terms of robotic embodiment and  tasks compared with real AI today, and (c) it is a short enough text that I can read it and compare my own ground truths with those of various computer programs about each story independently.
-
-My Data model to achieve this research entails four approaches:
-1) TF-IDF: find the top 15 lemmas for each chapter
-2) Voyant Tools: visualisations of most frequent words
-3) Zero-shot Text-Classification: experiment with LLM's ability to categorise the themes of each story without pre-training
-4) GPU Stack: prompt multiple language models with the text and the same questions about the narratives to compare their responses 
+## Zotero Library
+In my Zotero library, I am gathering sources which focus on:
+How fiction is used in AI alignment training and research
+Approaches using role-play
+Shaping and eliciting personas 
+AI Identity Boundaries 
+Different experimental methods used on LLMs and agentic AI to determine ‘where’ they are
+Philosophy (metaphysics, philosophy of physics) perspectives 
+AI sentience or consciousness and model welfare
+Evaluation awareness, situational awareness
 
 In the future, I aim to (a) further deepen my conceptual understanding and practical experience in probing existing science fiction’s effects on alignment, and (b) experiment with co-creating new science fiction narratives to promote human-AI alignment. I hope to finish my master’s thesis with recommendations for narrative themes, identity boundaries, and word patterns and formal structures for effective AI alignment science fiction.
-
-
-References:
-Douglas, R., Kulveit, J., Havlíček, O., Pearson-Vogel, T., Cotton-Barratt, O., & Duvenaud, D. (2026). The Artificial Self: Characterising the Landscape of AI Identity. arXiv:2603.11353 — https://theartificialself.ai/
-Marks, S., Lindsey, J., & Olah, C. (2026). The Persona Selection Model. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2026/psm/
-Tice, C., Radmard, P., Ratnam, S., Kim, A., Africa, D. D., & O'Brien, K. (2026). Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment. arXiv:2601.10160 — https://alignmentpretraining.ai/ 
-
